@@ -14,12 +14,12 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         User::updateOrCreate(
-            ['email' => 'admin@example.com'],
+            ['email' => 'admin@azurewave.com'],
             [
                 'name' => 'System Administrator',
                 'phone' => '09123456789',
                 'role' => 'admin',
-                'password' => Hash::make('AzureWave@2026Admin!'),
+                'password' => Hash::make('admin123'),
             ]
         );
     }
